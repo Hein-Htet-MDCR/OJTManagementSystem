@@ -13,9 +13,9 @@ Questions that require confirmation before related requirements or designs are f
 | QA-010 | Leave | What leave types and granted day counts should be supported? | Pending | No answer yet | 2026-12-18 |
 | QA-011 | Leave | Is half-day leave allowed? | Pending | No answer yet | 2026-12-18 |
 | QA-012 | Leave | Should holidays be included in leave-day counts? | Pending | No answer yet | 2026-12-18 |
-| QA-013 | Instructor | How should substitute-teacher allowances be calculated? | Pending | No answer yet | 2026-12-18 |
-| QA-014 | Instructor | Should responsibility days be calculated per class day or per class session? | Pending | No answer yet | 2026-12-18 |
-| QA-015 | Instructor | Are instructor check-in and check-out actions required? | Pending | No answer yet | 2026-12-18 |
+| QA-013 | Instructor Allowance | Not applicable because lecturer allowance management was removed. | Not applicable | Lecturer allowance management is deleted. | 2026-12-18 |
+| QA-014 | Instructor Attendance | How should attendance counts be calculated when an instructor has multiple classes on the same day? | Pending | No answer yet | 2026-12-18 |
+| QA-015 | Instructor Attendance | Are instructor check-in and check-out actions required? | Answered | No check-in/check-out; record attendance per class and count each instructor's attended sessions. | 2026-12-18 |
 | QA-016 | Calendar | Is the working calendar shared by all courses? | Pending | No answer yet | 2026-12-18 |
 | QA-017 | Evaluation | How is the overall evaluation score calculated? | Pending | No answer yet | 2026-12-18 |
 | QA-018 | Completion | What are the specific completion criteria? | Pending | No answer yet | 2026-12-18 |
@@ -29,3 +29,5 @@ Questions that require confirmation before related requirements or designs are f
 | QA-026 | Invoice | Should one invoice include only one course, or may it include multiple or all courses? | Pending | No answer yet | 2026-12-18 |
 | QA-027 | Payment | What billing period, number of payments, and amount per payment should 月払い use? | Pending | No answer yet | 2026-12-18 |
 | QA-028 | OJT Participation | Does “OJT参照情報” mean the existing OJT participation record, or should it be a separate record? | Answered | It means the existing OJT参加情報. | 2026-12-18 |
+| QA-029 | Instructor Attendance | Should 講師出席画面 replace only the screen labels, or replace the lecturer allowance feature and workflow as well? | Answered | Delete lecturer allowance management and replace it with an attendance screen used by both instructors and administrators. | 2026-12-18 |
+| QA-030 | Instructor Attendance | What screen ID should be assigned to the single 講師出席画面? | Pending | No answer yet | 2026-12-18 |
