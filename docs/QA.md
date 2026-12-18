@@ -26,5 +26,6 @@ Questions that require confirmation before related requirements or designs are f
 | QA-023 | Authentication | What password-change rule applies on first login? | Pending | No answer yet | 2026-12-18 |
 | QA-024 | Audit | What is the operation-log retention period and what events must be recorded? | Pending | No answer yet | 2026-12-18 |
 | QA-025 | Payment | Which of 一括払い, 分割払い, and 月払い should be enabled for each course, and can a course offer multiple options? | Pending | No answer yet | 2026-12-18 |
-| QA-026 | Invoice | Should an invoice cover one course only, or may it combine some or all courses for a student? | Pending | No answer yet | 2026-12-18 |
+| QA-026 | Invoice | Should one invoice include only one course, or may it include multiple or all courses? | Pending | No answer yet | 2026-12-18 |
 | QA-027 | Payment | What billing period, number of payments, and amount per payment should 月払い use? | Pending | No answer yet | 2026-12-18 |
+| QA-028 | OJT Participation | Does “OJT参照情報” mean the existing OJT participation record, or should it be a separate record? | Answered | It means the existing OJT参加情報. | 2026-12-18 |
